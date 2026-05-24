@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: S3DemoApp
+
+cloud:
+  aws:
+    region:
+      static: ap-south-1
+    bucket:
+      name: s3bucket-forspringbootupload-withoutkeys
