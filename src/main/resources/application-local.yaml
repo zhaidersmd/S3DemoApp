@@ -1,0 +1,9 @@
+cloud:
+  aws:
+    credentials:
+      access-key: access-key
+      secret-key: secret-key
+    region:
+      static: ap-south-1
+    bucket:
+      name: s3bucket-forspringbootupload-withoutkeys
