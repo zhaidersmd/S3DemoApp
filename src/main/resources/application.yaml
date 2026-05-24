@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: S3DemoApp
+
+cloud:
+  aws:
+    credentials:
+      access-key: AKIA3IPIT3LIX6X57Q6G
+      secret-key: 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
+    region:
+      static: ap-south-1
+    bucket:
+      name: zawsbucket1-774118824657-ap-south-1-an
